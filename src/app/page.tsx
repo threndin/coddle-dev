@@ -7,7 +7,7 @@ const coddleUrl = "https://usecoddle.com";
 const products = [
   { name: "Coddle", category: "AI ASSISTANT", summary: "Ask questions, shape ideas, and get help with everyday tasks.", url: coddleUrl, icon: "spark", action: "Visit Coddle", color: "orange" },
   { name: "Coddle Workspace", category: "TEAM COLLABORATION", summary: "Give your team one place to share notes, organize tasks, and work together.", url: "https://workspace.usecoddle.com", icon: "workspace", action: "Open Workspace", color: "blue" },
-  { name: "Coddle Learn", category: "LEARN TECH", summary: "Build technical skills through roadmaps, coding practice, and hands-on projects.", url: "https://learn.usecoddle.com", icon: "learn", action: "Explore Learn", color: "green" },
+  { name: "Coddle Learn", category: "LEARN TECH", summary: "Build technical skills through roadmaps, coding practice, and hands-on projects.", url: "https://learn.coddle.dev", icon: "learn", action: "Explore Learn", color: "green" },
 ] as const;
 
 export default function Home() {
